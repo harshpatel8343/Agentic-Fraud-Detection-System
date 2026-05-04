@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00128",
+  "generated_at": "2026-02-23T01:51:25.832679Z",
+  "alert_rank": 128,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 1,
+  "transaction": {
+    "trans_num": "4984fae955e0f7a5c5401d715e0ac648",
+    "cc_num": "676369110710",
+    "timestamp": "2020-09-24 23:57:45",
+    "amount_usd": 672.95,
+    "merchant": "fraud_Pacocha-Bauch",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 23,
+    "amt_z_score_vs_user_history": 4.41,
+    "txns_in_prior_60min": 2,
+    "customer_merchant_distance_km": 111.71
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00098",
+  "generated_at": "2026-02-23T01:51:25.829327Z",
+  "alert_rank": 98,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "53103672840000dba45d14a0a0fa5294",
+    "cc_num": "4998109455173950",
+    "timestamp": "2020-09-20 22:10:41",
+    "amount_usd": 522.27,
+    "merchant": "fraud_Greenholt, O'Hara and Balistreri",
+    "category": "shopping_net"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 3.371,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 22.92
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

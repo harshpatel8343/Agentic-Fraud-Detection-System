@@ -1,0 +1,19 @@
+• **Case Summary**: The transaction of $985.69 at fraud_Rippin, Kub and Mann on December 17, 2020, was flagged due to a high model risk score of 0.99896, indicating a significant likelihood of fraud. The transaction triggered 3 out of 4 rules, highlighting unusual spending behavior and timing.
+
+• **Main Risk Drivers**:
+  - **rule_user_amt_spike**: Amount Z-score of 8.867 standard deviations above cardholder baseline (High importance).
+  - **rule_odd_hour**: Transaction occurred at hour 23, within a suspicious window of 21-23 or 0-5 (Medium importance).
+  - **rule_high_velocity**: 3 transactions recorded in the prior 60 minutes (Medium importance).
+
+• **Research Support**:
+  - Source [2]: Highlights that frauds occur rarely compared to the total number of transactions, emphasizing the need for effective detection mechanisms for high-risk transactions.
+  - Source [4]: Discusses user behavior at the transaction level, indicating that transactions from cardholders with similar spending habits will exhibit similar aggregate variables, which is relevant in identifying anomalies like the one in this case.
+
+• **Recommended Investigator Actions**:
+  - Review transaction history for the cardholder to identify any additional suspicious transactions.
+  - Contact the cardholder to verify the legitimacy of the transaction.
+  - Monitor for any subsequent transactions from the same merchant or similar amounts within the suspicious time frame.
+
+• **Limitations / False Positive Risks**:
+  - The evidence quality is high, but there remains a low risk of false positives due to the strong signals from the triggered rules.
+  - Consideration should be given to the possibility of legitimate transactions occurring during odd hours or spikes in spending, particularly if the cardholder has a history of similar behavior.

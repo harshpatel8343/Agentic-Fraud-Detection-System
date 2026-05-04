@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00115",
+  "generated_at": "2026-02-23T01:51:25.831209Z",
+  "alert_rank": 115,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "63351d73ed1477455b980c2df7b3ca1c",
+    "cc_num": "372246459334925",
+    "timestamp": "2020-09-10 00:05:36",
+    "amount_usd": 808.9,
+    "merchant": "fraud_Kozey-Boehm",
+    "category": "shopping_net"
+  },
+  "evidence": {
+    "hour_of_day": 0,
+    "amt_z_score_vs_user_history": 6.459,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 96.79
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00194",
+  "generated_at": "2026-02-23T01:51:25.840574Z",
+  "alert_rank": 194,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 1,
+  "transaction": {
+    "trans_num": "ab91e7ff19e264deab202d3edb8be36d",
+    "cc_num": "4599285557366057",
+    "timestamp": "2020-10-24 23:14:06",
+    "amount_usd": 1139.97,
+    "merchant": "fraud_Heathcote, Yost and Kertzmann",
+    "category": "shopping_net"
+  },
+  "evidence": {
+    "hour_of_day": 23,
+    "amt_z_score_vs_user_history": 13.964,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 29.54
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

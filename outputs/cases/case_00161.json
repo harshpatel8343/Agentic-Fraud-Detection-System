@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00161",
+  "generated_at": "2026-02-23T01:51:25.836761Z",
+  "alert_rank": 161,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "e95d5e6238730a5e045c16f5ca0630c4",
+    "cc_num": "6595970453799027",
+    "timestamp": "2020-08-24 01:17:06",
+    "amount_usd": 461.53,
+    "merchant": "fraud_Kihn Inc",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 1,
+    "amt_z_score_vs_user_history": 3.387,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 55.81
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

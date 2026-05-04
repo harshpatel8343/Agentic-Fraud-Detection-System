@@ -1,0 +1,19 @@
+• **Case Summary**: The transaction of $1133.57 at fraud_Bashirian Group on 2020-07-18 was flagged due to a high model risk score of 0.99896, indicating a significant likelihood of fraud. The transaction triggered 3 out of 4 fraud detection rules, highlighting unusual spending behavior and timing.
+
+• **Main Risk Drivers**:  
+  - **rule_user_amt_spike**: Amount Z-score of 10.334 standard deviations above cardholder baseline (High importance)  
+  - **rule_odd_hour**: Transaction occurred at hour 23, within a suspicious window of 21-23 or 0-5 (Medium importance)  
+  - **rule_high_velocity**: 3 transactions in the prior 60 minutes (Medium importance)  
+
+• **Research Support**:  
+  - Source [2]: Highlights that fraud detection tasks often deal with unbalanced data, where frauds occur rarely compared to total transactions, emphasizing the need for robust detection methods for high-risk transactions.  
+  - Source [5]: Discusses the challenges of standard classification metrics in fraud detection, reinforcing the importance of identifying high-risk transactions effectively.  
+
+• **Recommended Investigator Actions**:  
+  - Review transaction details and history of the cardholder for any previous fraudulent activity.  
+  - Contact the cardholder to verify the legitimacy of the transaction.  
+  - Monitor for any additional transactions from the same merchant or similar amounts in the near future.  
+
+• **Limitations / False Positive Risks**:  
+  - The evidence quality is high, but there remains a low risk of false positives due to the strong signals from multiple rules.  
+  - Consider the possibility of legitimate high-value purchases occurring during odd hours, which may not necessarily indicate fraud.

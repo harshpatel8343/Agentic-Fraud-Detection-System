@@ -1,0 +1,19 @@
+• **Case Summary**: The transaction of $780.19 at fraud_Predovic Inc on 2020-10-25 was flagged due to a high model risk score of 0.99896, indicating a significant likelihood of fraud. The transaction triggered 3 out of 4 fraud detection rules, highlighting unusual spending behavior.
+
+• **Main Risk Drivers**:
+  - **rule_user_amt_spike**: Amount Z-score of 6.974 standard deviations above cardholder baseline (Weight: 4.1707, High)
+  - **rule_odd_hour**: Transaction occurred at hour 23, within a suspicious window of 21-23 or 0-5 (Weight: 2.7809, Medium)
+  - **rule_high_velocity**: 3 transactions recorded in the prior 60 minutes (Weight: 2.2522, Medium)
+
+• **Research Support**:
+  - Source [1] discusses the rarity of fraud occurrences compared to total transactions, emphasizing the need for effective detection methods in unbalanced datasets.
+  - Source [4] highlights the importance of analyzing user behavior at the transaction level, suggesting that transactions from cardholders with similar spending habits will exhibit similar aggregate variables.
+
+• **Recommended Investigator Actions**:
+  - Review the transaction details and history of the cardholder to identify any previous fraudulent activities or patterns.
+  - Contact the cardholder to verify the legitimacy of the transaction and gather additional context.
+  - Monitor for any subsequent transactions from the same cardholder or merchant for further anomalies.
+
+• **Limitations / False Positive Risks**:
+  - The evidence quality is high, but there remains a low risk of false positives due to the strong signals from the triggered rules.
+  - Consider the possibility of legitimate transactions occurring during odd hours or spikes in spending due to special events or promotions.

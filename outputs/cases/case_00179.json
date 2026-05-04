@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00179",
+  "generated_at": "2026-02-23T01:51:25.838684Z",
+  "alert_rank": 179,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "440f3a1ce79e3c163603038af99e452b",
+    "cc_num": "30175986190993",
+    "timestamp": "2020-12-22 03:06:56",
+    "amount_usd": 356.78,
+    "merchant": "fraud_Friesen Inc",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 3,
+    "amt_z_score_vs_user_history": 3.332,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 44.32
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

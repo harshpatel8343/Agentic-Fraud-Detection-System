@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00094",
+  "generated_at": "2026-02-23T01:51:25.828877Z",
+  "alert_rank": 94,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "24e15fc330a0730f42e3690eca317ff3",
+    "cc_num": "213120463918358",
+    "timestamp": "2020-11-09 01:26:31",
+    "amount_usd": 470.8,
+    "merchant": "fraud_Mayert Group",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 1,
+    "amt_z_score_vs_user_history": 5.03,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 80.2
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

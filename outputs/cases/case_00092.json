@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00092",
+  "generated_at": "2026-02-23T01:51:25.828666Z",
+  "alert_rank": 92,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "9076a0aee345651336f5af871f86cd28",
+    "cc_num": "676369110710",
+    "timestamp": "2020-08-28 22:57:52",
+    "amount_usd": 542.69,
+    "merchant": "fraud_Reynolds-Schinner",
+    "category": "misc_pos"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 3.525,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 28.44
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

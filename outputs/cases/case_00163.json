@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00163",
+  "generated_at": "2026-02-23T01:51:25.836979Z",
+  "alert_rank": 163,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "ee55cf65e65fc25251279e829849da64",
+    "cc_num": "2712209726293386",
+    "timestamp": "2020-12-27 22:29:02",
+    "amount_usd": 1616.82,
+    "merchant": "fraud_Schroeder, Wolff and Hermiston",
+    "category": "travel"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 9.294,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 119.79
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

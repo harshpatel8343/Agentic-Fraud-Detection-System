@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00142",
+  "generated_at": "2026-02-23T01:51:25.834280Z",
+  "alert_rank": 142,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "6b2a83d2ebbe452c8ee2d25fb6d1dc2e",
+    "cc_num": "2713913904780408",
+    "timestamp": "2020-08-31 04:23:26",
+    "amount_usd": 576.79,
+    "merchant": "fraud_Lynch Ltd",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 4,
+    "amt_z_score_vs_user_history": 5.431,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 55.39
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

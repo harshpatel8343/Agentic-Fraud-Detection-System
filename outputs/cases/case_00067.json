@@ -1,0 +1,34 @@
+{
+  "case_id": "CASE-00067",
+  "generated_at": "2026-02-23T01:51:25.825531Z",
+  "alert_rank": 67,
+  "model_risk_score": 0.990814,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "d3bc5255f720b7020b1539a6b6402987",
+    "cc_num": "581508178315",
+    "timestamp": "2020-08-07 22:21:08",
+    "amount_usd": 502.99,
+    "merchant": "fraud_Tillman LLC",
+    "category": "travel"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 4.6,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 137.7
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike",
+    "rule_far_distance"
+  ],
+  "rules_triggered_count": 3,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

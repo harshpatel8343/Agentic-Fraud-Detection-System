@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00170",
+  "generated_at": "2026-02-23T01:51:25.837731Z",
+  "alert_rank": 170,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "19f328d460500ced83fe2d8a151f2a1c",
+    "cc_num": "4301028321766222513",
+    "timestamp": "2020-09-06 22:33:21",
+    "amount_usd": 499.66,
+    "merchant": "fraud_Kilback, Nitzsche and Leffler",
+    "category": "travel"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 4.156,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 63.9
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00155",
+  "generated_at": "2026-02-23T01:51:25.836000Z",
+  "alert_rank": 155,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "828f7a2ffdff5ef4db57f2793e0a5df4",
+    "cc_num": "4003771737807706",
+    "timestamp": "2020-12-14 02:11:31",
+    "amount_usd": 726.91,
+    "merchant": "fraud_Weimann, Kuhic and Beahan",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 2,
+    "amt_z_score_vs_user_history": 5.047,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 115.39
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

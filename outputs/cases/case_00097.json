@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00097",
+  "generated_at": "2026-02-23T01:51:25.829218Z",
+  "alert_rank": 97,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "b276a953235c8b15b3062c0fbb7e70ce",
+    "cc_num": "6011934240159560",
+    "timestamp": "2020-09-14 22:29:54",
+    "amount_usd": 515.33,
+    "merchant": "fraud_Hyatt-Blick",
+    "category": "travel"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 4.02,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 81.68
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

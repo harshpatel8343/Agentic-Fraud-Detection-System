@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00175",
+  "generated_at": "2026-02-23T01:51:25.838265Z",
+  "alert_rank": 175,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "e45c75e592c155dc0d5f2c5277695674",
+    "cc_num": "3527063666782582",
+    "timestamp": "2020-12-29 01:02:09",
+    "amount_usd": 1332.33,
+    "merchant": "fraud_Nitzsche, Kessler and Wolff",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 1,
+    "amt_z_score_vs_user_history": 11.567,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 94.6
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

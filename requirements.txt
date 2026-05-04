@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-text-splitters
+pypdf
+sentence-transformers
+faiss-cpu
+langgraph
+openai
+python-dotenv
+numpy
+streamlit
+matplotlib
+pandas

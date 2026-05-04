@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00127",
+  "generated_at": "2026-02-23T01:51:25.832565Z",
+  "alert_rank": 127,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 1,
+  "transaction": {
+    "trans_num": "e426c61a701ffa11aa36bd861b54d33f",
+    "cc_num": "676369110710",
+    "timestamp": "2020-09-24 23:39:49",
+    "amount_usd": 875.14,
+    "merchant": "fraud_Pagac LLC",
+    "category": "shopping_pos"
+  },
+  "evidence": {
+    "hour_of_day": 23,
+    "amt_z_score_vs_user_history": 5.903,
+    "txns_in_prior_60min": 1,
+    "customer_merchant_distance_km": 111.46
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

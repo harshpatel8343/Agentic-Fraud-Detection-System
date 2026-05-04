@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00157",
+  "generated_at": "2026-02-23T01:51:25.836225Z",
+  "alert_rank": 157,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "eeceb2710ca3d7799c88f6b14570fba3",
+    "cc_num": "2256234701263057",
+    "timestamp": "2020-09-28 03:31:02",
+    "amount_usd": 654.61,
+    "merchant": "fraud_Kunde-Sanford",
+    "category": "misc_net"
+  },
+  "evidence": {
+    "hour_of_day": 3,
+    "amt_z_score_vs_user_history": 3.453,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 56.95
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

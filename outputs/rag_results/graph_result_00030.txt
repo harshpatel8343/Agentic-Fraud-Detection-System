@@ -1,0 +1,19 @@
+• **Case Summary**: This case involves a transaction of $925.31 at fraud_Lemke-Gutmann on December 7, 2020, which was flagged due to a high model risk score of 0.99896. The transaction exhibited multiple risk factors, indicating a high likelihood of fraud.
+
+• **Main Risk Drivers**:
+  - **rule_user_amt_spike**: Amount Z-score of 3.659 standard deviations above cardholder baseline; weight = 4.1707 (High).
+  - **rule_odd_hour**: Transaction occurred at hour 23, within a suspicious window (21-23 or 0-5); weight = 2.7809 (Medium).
+  - **rule_high_velocity**: Three transactions in the prior 60 minutes; weight = 2.2522 (Medium).
+
+• **Research Support**:
+  - Source [2]: Highlights that fraud detection tasks deal with unbalanced problems where frauds occur rarely compared to total transactions, emphasizing the need for effective detection methods for high-risk transactions.
+  - Source [4]: Discusses user behavior at the transaction level, indicating that transactions from cardholders with similar spending habits will share similar aggregate variables, which is relevant for identifying anomalies.
+
+• **Recommended Investigator Actions**:
+  - Review transaction history for the cardholder to identify any additional suspicious activities.
+  - Contact the cardholder to verify the legitimacy of the transaction.
+  - Monitor for any subsequent transactions from the same merchant or similar amounts.
+
+• **Limitations / False Positive Risks**:
+  - The evidence quality is high, but there is a low risk of false positives due to the presence of multiple strong signals.
+  - Consider the possibility that legitimate transactions may occur during odd hours or involve higher amounts due to specific circumstances.

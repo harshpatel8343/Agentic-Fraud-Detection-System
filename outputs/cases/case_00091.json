@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00091",
+  "generated_at": "2026-02-23T01:51:25.828557Z",
+  "alert_rank": 91,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "0cd9dfd61781a97a27e81c7f9a8dd456",
+    "cc_num": "3528231451607350",
+    "timestamp": "2020-09-20 00:07:50",
+    "amount_usd": 625.56,
+    "merchant": "fraud_Gleason-Macejkovic",
+    "category": "shopping_net"
+  },
+  "evidence": {
+    "hour_of_day": 0,
+    "amt_z_score_vs_user_history": 4.4,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 47.51
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

@@ -1,0 +1,32 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Large data files — download from Kaggle separately
+fraudTrain.csv
+fraudTest.csv
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude internal
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

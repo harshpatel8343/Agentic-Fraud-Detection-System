@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00079",
+  "generated_at": "2026-02-23T01:51:25.826947Z",
+  "alert_rank": 79,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 0,
+  "transaction": {
+    "trans_num": "10ec0b991fa481463bbb9d2ca7438997",
+    "cc_num": "372246459334925",
+    "timestamp": "2020-10-17 01:27:33",
+    "amount_usd": 463.39,
+    "merchant": "fraud_Little, Gutmann and Lynch",
+    "category": "shopping_net"
+  },
+  "evidence": {
+    "hour_of_day": 1,
+    "amt_z_score_vs_user_history": 3.495,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 39.62
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}

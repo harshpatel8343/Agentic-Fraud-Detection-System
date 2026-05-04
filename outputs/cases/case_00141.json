@@ -1,0 +1,33 @@
+{
+  "case_id": "CASE-00141",
+  "generated_at": "2026-02-23T01:51:25.834167Z",
+  "alert_rank": 141,
+  "model_risk_score": 0.990201,
+  "ground_truth_is_fraud": 1,
+  "transaction": {
+    "trans_num": "71f3dbed522945c07b7bf13e9b176b4f",
+    "cc_num": "60495593109",
+    "timestamp": "2020-09-27 22:00:17",
+    "amount_usd": 906.85,
+    "merchant": "fraud_Bogisich-Homenick",
+    "category": "misc_net"
+  },
+  "evidence": {
+    "hour_of_day": 22,
+    "amt_z_score_vs_user_history": 11.428,
+    "txns_in_prior_60min": 0,
+    "customer_merchant_distance_km": 35.64
+  },
+  "rules_triggered": [
+    "rule_odd_hour",
+    "rule_user_amt_spike"
+  ],
+  "rules_triggered_count": 2,
+  "model_learned_weights": {
+    "rule_odd_hour": 2.7809,
+    "rule_user_amt_spike": 4.1707,
+    "rule_high_velocity": 2.2522,
+    "rule_far_distance": 0.0653
+  },
+  "risk_interpretation": "HIGH"
+}
